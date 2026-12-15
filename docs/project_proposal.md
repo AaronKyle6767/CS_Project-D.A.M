@@ -127,7 +127,7 @@ File too big to attach here. File is attached in repository as `docs/wireframe.p
 
 ## XII. References and Resources
 - Viloria, P.M., Jr. *Computer Science 2 - Yearlong Programming Project: Data Insights Dashboard (Project Milestone 1 Details).*
-- Python Software Foundation. *Python 3 Standard Library Documentation (`json`, `statistics`, `random`, `os`).* https://docs.python.org/3/library/
+- Python Software Foundation. *Python 3 Standard Library Documentation (`json`, `statistics`, `random`).* https://docs.python.org/3/library/
 - Matplotlib Development Team. *Matplotlib: Visualization with Python (`matplotlib.pyplot`).* https://matplotlib.org/
 - Streamlit Inc. *Streamlit Documentation (Optional Future UI reference).* https://docs.streamlit.io/
 - Khan Academy. *What is interest and how does it work? (Article).* https://www.khanacademy.org/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:budgeting-and-saving/xa6995ea67a8e9fdd:saving-money/a/what-is-interest-and-how-does-it-work
