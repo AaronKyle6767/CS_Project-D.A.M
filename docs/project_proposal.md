@@ -1,5 +1,5 @@
-> **Disclaimer:** Everything here is tentative; minor changes might be made if the situation requires. — J.O.  
-> Stuff r gonna change if some things are too difficult to achieve (for us or to the player). — A.A.
+> **Disclaimer:** Everything here is tentative; minor changes might be made if the situation requires. - J.O.  
+> Stuff r gonna change if some things are too difficult to achieve (for us or to the player). - A.A.
 
 # ANNEX F – Project Proposal
 
@@ -142,3 +142,5 @@ Project Status:
 - [ ] For Resubmission
 
 Teacher’s Signature: ______________________ Date: __________________
+
+Written in Docs, Converted using online converter and manual edits.
